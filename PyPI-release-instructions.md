@@ -38,6 +38,8 @@ pip install ml4bio
 ```
 
 It may take 5-10 minutes for the latest version to be available on PyPI.
+Git Bash has a [known issue](https://github.com/git-for-windows/build-extra/blob/master/ReleaseNotes.md#known-issues) with MinTTY that causes the `twine` command to [hang](https://github.com/pypa/packaging-problems/issues/197).
+Add `winpty` before the `twine` commands as a workaround.
 
 Finally, tag the git commit and push a new release to GitHub.
 For example, for version `0.1.1` execute.

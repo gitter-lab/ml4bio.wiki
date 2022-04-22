@@ -52,6 +52,9 @@ Visit <https://github.com/gitter-lab/ml4bio/releases> and draft a new release fo
 Manually add release notes describing the changes since the last release.
 Review the [commits since the last release](https://github.com/gitter-lab/ml4bio/compare/v0.1.1...master) and pull requests referenced by those commits to help prepare release notes.
 
+After making the release, visit the [Zenodo archive](https://doi.org/10.5281/zenodo.6478104).
+Update the contributor list, software license, reference, and any other metadata.
+
 New maintainers can be added to the `ml4bio` package on PyPI.
 They can then upload new releases.
 To do this, the owner (`agitter`) would visit <https://pypi.org/manage/project/ml4bio/collaboration/> and add the new maintainer's PyPI username.
